@@ -4,7 +4,7 @@ from pydantic import BaseModel
 from fastapi import FastAPI, HTTPException
 
 app = FastAPI(title="API de Livros")
-
+#utiliza uma lista com dicionarios para simular um banco de dados em memória
 livros_db = {
     1: {
         "uuid": uuid4(),
